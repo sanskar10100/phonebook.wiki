@@ -1,1 +1,1 @@
-Welcome to the phonebook wiki!
+Read [Python Style Guide](https://github.com/AritificialPhysics/phonebook/wiki/Python-Style-Guide)
