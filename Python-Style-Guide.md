@@ -134,8 +134,7 @@ Code blocks should be indented exactly **4 spaces**. Set your tab to 4-space len
 
   ```python
   class Person:
-      """
-      A class to describe a person.
+      """A class to describe a person.
 
       Attributes :-
       name_first: first name of the person (str)
